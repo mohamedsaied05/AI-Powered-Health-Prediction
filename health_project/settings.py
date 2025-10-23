@@ -25,6 +25,10 @@ SECRET_KEY = 'django-insecure-%ojgbz7@8(2b&@0vy_8=s9ymlc95^j4)1*u_uv&s-_#t#ki2v4
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
+CSRF_TRUSTED_ORIGINS = [
+    'https://ai-powered-health-prediction-production.up.railway.app',
+]
+
 ALLOWED_HOSTS = ['*']
 
 
